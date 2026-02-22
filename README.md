@@ -1,0 +1,2 @@
+# actividadsena.
+hacer un programa
